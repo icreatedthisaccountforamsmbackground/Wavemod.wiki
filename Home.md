@@ -1,1 +1,1 @@
-![alt](https://github.com/icreatedthisaccountforamsmbackground/Wavemod/blob/93d7b27ba5a63d8a9c5e8e3ea2c4eeb27663bc56/thumbnail.jpg)
+![alt](banner.png)
